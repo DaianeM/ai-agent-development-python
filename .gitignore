@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environment
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Generated files
+generated_image.jpg
+test_document.pdf
+
+# Test artifacts
+.pytest_cache/

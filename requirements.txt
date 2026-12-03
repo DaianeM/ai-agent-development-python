@@ -1,0 +1,4 @@
+smolagents[litellm]==1.26.0
+gradio==6.33.0
+pytz==2026.6
+pypdf==7.2.0
